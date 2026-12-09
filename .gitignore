@@ -2,3 +2,17 @@ site/
 .venv/
 __pycache__/
 *.py[cod]
+
+# --- secrets (added for Mac migration) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+.credentials*
+*.token
+.dev.vars

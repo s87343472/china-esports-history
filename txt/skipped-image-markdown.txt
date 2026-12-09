@@ -1,0 +1,17 @@
+Markdown files skipped because they contain image markup. Convert these manually if you need to preserve image context.
+
+- docs/zh/chapters/13-川军先锋-马天元.md
+- docs/zh/chapters/30-世界级中国CS指挥官-Alex卞正伟.md
+- docs/zh/chapters/37-格斗天王-小孩曾卓君.md
+- docs/zh/chapters/41-另起一行做电竞-刘义峰.md
+- docs/zh/chapters/序章-TEDx演讲-让路更多一些.md
+- docs/zh/gamehistory/04-雪猹-我们错过的不止是几台游戏机.md
+- docs/zh/gamehistory/07-单隽的困惑-中国独立游戏人.md
+- docs/zh/gamehistory/番外-波士顿棒球记.md
+- docs/zh/appendix/03-为什么大多电竞组织和赛事都在上海.md
+- docs/zh/appendix/04-两年后，再看移动电竞.md
+- docs/zh/appendix/05-中国游戏格斗圈-凝固的『芳华』.md
+- docs/zh/appendix/06-电竞比赛规则探索的牺牲品-韩国KTA战队.md
+- docs/zh/appendix/07-黑暗前的黎明-WCG2003未播出的纪录片.md
+- docs/zh/appendix/08-2003年瑞典SK战队访华.md
+- docs/zh/appendix/09-新书发布会.md
